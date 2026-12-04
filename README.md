@@ -96,4 +96,3 @@ The goal of SmartReceiptApp is to provide a simple and convenient way to manage 
 
 ---
 
-Thank you for visiting SmartReceiptApp! 😊
